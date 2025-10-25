@@ -1,0 +1,319 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans:wght@400;600&display=swap');
+
+:root {
+    --primary-color: #0d6efd; 
+    --dark-color: #212529;   
+    --light-color: #f8f9fa;   
+    --white-color: #ffffff;
+    --text-color: #495057;   
+    --navbar-height: 70px;   
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif; 
+    color: var(--text-color);
+    background-color: var(--light-color); 
+    padding-top: var(--navbar-height); 
+    line-height: 1.7; 
+}
+
+h1, h2, h3, h4, h5, h6, .nav-brand {
+    font-family: 'Montserrat', sans-serif;
+    color: var(--dark-color);
+    font-weight: 700;
+}
+
+main > .container {
+    padding: 3rem 2rem;
+    background-color: var(--white-color);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    border-radius: 8px; 
+    margin-bottom: 2rem; 
+}
+
+h2 {
+    font-size: 2.25rem;
+    margin-bottom: 1.5rem;
+    border-bottom: 3px solid var(--primary-color);
+    padding-bottom: 0.5rem;
+    display: inline-block; 
+}
+
+h2 .icon {
+    margin-right: 0.75rem;
+}
+
+a {
+   color: var(--primary-color);
+   text-decoration: none;
+   transition: all 0.3s ease;
+}
+
+a:hover {
+    color: #0056b3; 
+    text-decoration: underline;
+}
+
+ul, ol {
+    padding-left: 1.5rem;
+}
+
+.navbar {
+    height: var(--navbar-height);
+    background-color: var(--white-color);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1030;
+    
+    display: block;
+    padding: 0;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-brand {
+    font-size: 1.75rem;
+    color: var(--dark-color);
+    text-decoration: none;
+}
+.nav-brand:hover {
+    text-decoration: none;
+    color: var(--primary-color);
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-menu li {
+    margin-left: 2rem; 
+}
+
+.nav-menu a {
+    color: var(--text-color);
+    font-weight: 600; 
+    font-size: 1rem;
+    padding: 0.5rem 0;
+    text-decoration: none;
+    position: relative; 
+}
+
+.nav-menu a::after {
+    content: '';
+    display: block;
+    width: 0;
+    height: 2px;
+    background: var(--primary-color);
+    transition: width .3s;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+}
+
+.nav-menu a:hover::after {
+    width: 100%;
+}
+.nav-menu a:hover {
+    text-decoration: none; 
+    color: var(--dark-color);
+}
+
+.nav-toggle {
+    display: none;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0.5rem;
+}
+
+.nav-toggle .bar {
+    display: block;
+    width: 25px;
+    height: 3px;
+    background-color: var(--dark-color);
+    margin: 5px 0;
+    transition: all 0.3s ease-in-out;
+    border-radius: 3px;
+}
+
+#intro {
+    padding: 4rem 1.5rem;
+    background-color: var(--white-color);
+    text-align: center;
+    border-radius: 0;
+    margin-bottom: 2rem;
+    background-image: linear-gradient(to top, #f0f4f8 0%, #e6eef5 100%);
+}
+
+.profile-pic {
+    width: 180px; 
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid var(--white-color);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15); 
+    margin-bottom: 1.5rem;
+}
+
+#intro h1 {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+}
+
+#intro em {
+    font-size: 1.25rem;
+    color: var(--text-color);
+    font-style: italic;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+#intro p {
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+}
+
+#personal-record ul {
+    list-style: none;
+    padding: 0;
+}
+#personal-record li {
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+.skills-list {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem; 
+}
+
+.skills-list li {
+    background-color: #e7f5ff; 
+    color: #0056b3; 
+    padding: 0.75rem 1.5rem;
+    border-radius: 50px;
+    font-size: 1rem;
+    font-weight: 600;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    transition: all 0.3s ease;
+}
+
+.skills-list li:hover {
+    transform: translateY(-3px); 
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.contact-list {
+    list-style: none; 
+    padding-left: 0;
+}
+
+.contact-list li {
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap; 
+}
+
+.contact-list li strong {
+    color: var(--dark-color);
+    margin-right: 0.5rem;
+    min-width: 120px; 
+}
+
+@media (max-width: 992px) { 
+    
+    .nav-menu {
+        display: none; 
+        
+        flex-direction: column;
+        width: 100%;
+        background-color: var(--white-color);
+        position: absolute;
+        top: var(--navbar-height); 
+        left: 0;
+        padding: 1rem 0;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        border-top: 1px solid #eee;
+    }
+
+    .nav-menu.active {
+        display: flex; 
+    }
+
+    .nav-menu li {
+        margin: 0;
+        width: 100%;
+    }
+
+    .nav-menu a {
+        display: block;
+        padding: 1rem 1.5rem;
+        width: 100%;
+        border-bottom: 1px solid #f0f0f0;
+    }
+    
+    .nav-menu a::after {
+        display: none; 
+    }
+
+    .nav-menu a:hover {
+        background-color: var(--light-color); 
+    }
+
+    .nav-toggle {
+        display: block; 
+    }
+
+    .nav-toggle.active .bar:nth-child(2) {
+        opacity: 0;
+    }
+    .nav-toggle.active .bar:nth-child(1) {
+        transform: rotate(45deg) translate(5px, 5px);
+    }
+    .nav-toggle.active .bar:nth-child(3) {
+        transform: rotate(-45deg) translate(7px, -7px);
+    }
+
+    h1 { font-size: 2.5rem; }
+    h2 { font-size: 2rem; }
+    main > .container { padding: 2rem 1.5rem; }
+    #intro { padding: 3rem 1.5rem; }
+}
+.navbar {
+  background-color: #ffffff;
+}
+
+.nav-link {
+  color: #374151 !important;
+  font-weight: 500;
+  transition: color 0.3s ease, background 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #06b6d4 !important;
+  background-color: rgba(6,182,212,0.1);
+  border-radius: 8px;
+}
